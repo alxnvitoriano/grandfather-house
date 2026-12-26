@@ -25,7 +25,7 @@ const Category = () => {
                     Compre por Categoria
                 </h2>
                 <p className="text-gray-600 mx-w-2xl mx-auto">
-                    lorem ipsum dolor sit amet ...
+                    Encontre árvores, enfeites e luzes para cada canto da sua casa.
                 </p>
             </div>
             <div className="flex flex-wrap justify-center gap-4 mb-12"

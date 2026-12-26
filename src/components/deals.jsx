@@ -81,8 +81,7 @@ const Deals = () => {
                         </div>
                         
                         <p className="text-xs text-gray-500 md:text-sm mb-3 leading-relaxed">
-                            Lorem ipsum dolor sit amet consectetur adipisicing elit. 
-                            Autem nisi quaerat ad architecto commodi dolorum quibusdam.
+                            {featuredProducts[0].description}
                         </p>
                         <div className="flex items-center gap-3 mb-3 justify-center sm:justify-start">
                             <span className='text-red-500 font-bold text-xl md:text-2xl'>
